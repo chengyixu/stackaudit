@@ -1,0 +1,33 @@
+{
+  "name": "@chengyixu/stackaudit",
+  "version": "1.0.0",
+  "description": "CLI to audit your project's npm packages: outdated versions, CVEs, bundle size estimates, and alternative suggestions for bloated deps",
+  "main": "index.js",
+  "bin": {
+    "stackaudit": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "npm",
+    "audit",
+    "security",
+    "outdated",
+    "bundle-size",
+    "dependencies",
+    "cve",
+    "cli",
+    "devtools"
+  ],
+  "author": "chengyixu <786921189abc82@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chengyixu/stackaudit"
+  },
+  "homepage": "https://github.com/chengyixu/stackaudit#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
